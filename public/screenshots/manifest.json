@@ -1,0 +1,148 @@
+{
+  "slots": [
+    {
+      "id": "feature-0-card",
+      "component": "FeaturesSection",
+      "featureIndex": 0,
+      "label": "Screenshot: An active Character Chat conversation screen showing a user message and an AI response styled as a historical figure, with the character's name and avatar displayed at the top.",
+      "hint": "Recommended: portrait orientation, full screen showing the chat thread and character header",
+      "filename": null
+    },
+    {
+      "id": "feature-0-deepdive",
+      "component": "FeatureDeepDive",
+      "featureIndex": 0,
+      "label": "Screenshot: An active Character Chat conversation screen showing a user message and an AI response styled as a historical figure, with the character's name and avatar displayed at the top.",
+      "hint": "Recommended: portrait orientation, full screen showing the chat thread and character header",
+      "filename": null
+    },
+    {
+      "id": "feature-1-card",
+      "component": "FeaturesSection",
+      "featureIndex": 1,
+      "label": "Screenshot: The Image Generation screen showing a text prompt input field at the bottom and a freshly generated AI image displayed prominently in the center of the screen.",
+      "hint": "Recommended: portrait orientation, upper two-thirds showing the generated image and lower third showing the prompt input",
+      "filename": null
+    },
+    {
+      "id": "feature-1-deepdive",
+      "component": "FeatureDeepDive",
+      "featureIndex": 1,
+      "label": "Screenshot: The Image Generation screen showing a text prompt input field at the bottom and a freshly generated AI image displayed prominently in the center of the screen.",
+      "hint": "Recommended: portrait orientation, upper two-thirds showing the generated image and lower third showing the prompt input",
+      "filename": null
+    },
+    {
+      "id": "feature-2-card",
+      "component": "FeaturesSection",
+      "featureIndex": 2,
+      "label": "Screenshot: The Text Writing Assistant interface showing a user's writing prompt at the top and a multi-paragraph AI-generated text response below, with an input field at the bottom for follow-up instructions.",
+      "hint": "Recommended: portrait orientation, full screen showing the conversation-style writing interface",
+      "filename": null
+    },
+    {
+      "id": "feature-2-deepdive",
+      "component": "FeatureDeepDive",
+      "featureIndex": 2,
+      "label": "Screenshot: The Text Writing Assistant interface showing a user's writing prompt at the top and a multi-paragraph AI-generated text response below, with an input field at the bottom for follow-up instructions.",
+      "hint": "Recommended: portrait orientation, full screen showing the conversation-style writing interface",
+      "filename": null
+    },
+    {
+      "id": "feature-3-card",
+      "component": "FeaturesSection",
+      "featureIndex": 3,
+      "label": "Screenshot: A chat screen showing a user's search query followed by an AI response that includes web-sourced information, with visual indicators showing that web search was used.",
+      "hint": "Recommended: portrait orientation, mid-screen focused on the AI response card with search source indicators",
+      "filename": null
+    },
+    {
+      "id": "feature-3-deepdive",
+      "component": "FeatureDeepDive",
+      "featureIndex": 3,
+      "label": "Screenshot: A chat screen showing a user's search query followed by an AI response that includes web-sourced information, with visual indicators showing that web search was used.",
+      "hint": "Recommended: portrait orientation, mid-screen focused on the AI response card with search source indicators",
+      "filename": null
+    },
+    {
+      "id": "feature-4-card",
+      "component": "FeaturesSection",
+      "featureIndex": 4,
+      "label": "Screenshot: The Language Learning tutor chat screen showing a bilingual exchange between the user and the AI tutor, with corrections and explanations highlighted in the AI's responses.",
+      "hint": "Recommended: portrait orientation, full chat thread visible showing a multi-turn tutoring exchange",
+      "filename": null
+    },
+    {
+      "id": "feature-4-deepdive",
+      "component": "FeatureDeepDive",
+      "featureIndex": 4,
+      "label": "Screenshot: The Language Learning tutor chat screen showing a bilingual exchange between the user and the AI tutor, with corrections and explanations highlighted in the AI's responses.",
+      "hint": "Recommended: portrait orientation, full chat thread visible showing a multi-turn tutoring exchange",
+      "filename": null
+    },
+    {
+      "id": "feature-5-card",
+      "component": "FeaturesSection",
+      "featureIndex": 5,
+      "label": "Screenshot: The Smart Summary screen showing a large block of pasted input text on one side and a clean, bulleted AI-generated summary displayed below or alongside it.",
+      "hint": "Recommended: portrait orientation, showing both the input area and the summary output in a scrollable single-column layout",
+      "filename": null
+    },
+    {
+      "id": "feature-5-deepdive",
+      "component": "FeatureDeepDive",
+      "featureIndex": 5,
+      "label": "Screenshot: The Smart Summary screen showing a large block of pasted input text on one side and a clean, bulleted AI-generated summary displayed below or alongside it.",
+      "hint": "Recommended: portrait orientation, showing both the input area and the summary output in a scrollable single-column layout",
+      "filename": null
+    },
+    {
+      "id": "feature-6-card",
+      "component": "FeaturesSection",
+      "featureIndex": 6,
+      "label": "Screenshot: The Chat History screen showing a scrollable list of past conversations organized by date, with favorite-marked sessions highlighted or starred at the top.",
+      "hint": "Recommended: portrait orientation, full list view showing conversation titles, timestamps, and favorite indicators",
+      "filename": null
+    },
+    {
+      "id": "feature-6-deepdive",
+      "component": "FeatureDeepDive",
+      "featureIndex": 6,
+      "label": "Screenshot: The Chat History screen showing a scrollable list of past conversations organized by date, with favorite-marked sessions highlighted or starred at the top.",
+      "hint": "Recommended: portrait orientation, full list view showing conversation titles, timestamps, and favorite indicators",
+      "filename": null
+    },
+    {
+      "id": "feature-7-card",
+      "component": "FeaturesSection",
+      "featureIndex": 7,
+      "label": "Screenshot: A chat input area showing the active Voice Input mode with a microphone icon highlighted and a live speech-to-text transcription appearing in the input field.",
+      "hint": "Recommended: portrait orientation, bottom third of the screen focused on the input bar with the active microphone state visible",
+      "filename": null
+    },
+    {
+      "id": "feature-7-deepdive",
+      "component": "FeatureDeepDive",
+      "featureIndex": 7,
+      "label": "Screenshot: A chat input area showing the active Voice Input mode with a microphone icon highlighted and a live speech-to-text transcription appearing in the input field.",
+      "hint": "Recommended: portrait orientation, bottom third of the screen focused on the input bar with the active microphone state visible",
+      "filename": null
+    },
+    {
+      "id": "feature-8-card",
+      "component": "FeaturesSection",
+      "featureIndex": 8,
+      "label": "Screenshot: A conversation screen showing a branching point in the chat thread with visual indicators for multiple branches, and a branch navigation control allowing the user to switch between conversation paths.",
+      "hint": "Recommended: portrait orientation, mid-to-full screen showing the branch point in the conversation thread and branch selector UI",
+      "filename": null
+    },
+    {
+      "id": "feature-8-deepdive",
+      "component": "FeatureDeepDive",
+      "featureIndex": 8,
+      "label": "Screenshot: A conversation screen showing a branching point in the chat thread with visual indicators for multiple branches, and a branch navigation control allowing the user to switch between conversation paths.",
+      "hint": "Recommended: portrait orientation, mid-to-full screen showing the branch point in the conversation thread and branch selector UI",
+      "filename": null
+    }
+  ]
+}
